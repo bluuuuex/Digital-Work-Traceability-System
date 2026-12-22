@@ -15,7 +15,7 @@ public class RpcRequestUtil {
     public static String url = "http://10.20.0.62:8180";
     public static String contentType = "application/json";
     public static String mainAddress = "0x05a016fe7c89c55d35b372811f8c28aebad783e2";
-    public static String mainPassword = "123456";
+    public static String mainPassword = System.getenv("ETH_MAIN_PASSWORD");
 
     public static String doRequest(String methodName,Object[] params) throws Throwable {
 
